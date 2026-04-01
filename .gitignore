@@ -1,0 +1,33 @@
+*.png
+portfolio
+
+# Build artifacts
+bin/
+dist/
+build/
+*.exe
+*.exe~
+*.app
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go coverage and profiling
+coverage.out
+*.coverprofile
+cpu.prof
+mem.prof
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
